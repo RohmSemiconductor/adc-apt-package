@@ -1,0 +1,14 @@
+Package: adcapp
+Version: 1.0.0
+Architecture: all
+Depends: python3, avahi-daemon
+Maintainer: You <anssi.rauhala@fi.rohmeurope.com>
+Priority: optional
+Section: web
+Filename: pool/main/a/adcapp/adcapp_1.0.0_all.deb
+Size: 252036
+SHA256: ff400edbb54c0fe2a8f136f5a9c8dbe0b2fbe0594905e4d6cc98761209bc14b0
+SHA1: 564ad64c2d845d2886972cb45fdd3ef6d77b85fd
+MD5sum: 9fb1b3bb35908475bba3081fa64b7506
+Description: ADC App web UI and server. Serves the web UI and API over mDNS on the local network.
+

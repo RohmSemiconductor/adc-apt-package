@@ -1,0 +1,5 @@
+Component: main
+Origin: adcapp
+Label: adcapp
+Architecture: arm64
+Description: adcapp apt repository

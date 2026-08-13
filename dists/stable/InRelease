@@ -4,35 +4,44 @@ Hash: SHA512
 Origin: adcapp
 Label: adcapp
 Codename: stable
-Date: Thu, 13 Aug 2026 09:31:20 UTC
-Architectures: armhf
+Date: Thu, 13 Aug 2026 10:08:31 UTC
+Architectures: armhf arm64
 Components: main
 Description: adcapp apt repository
 MD5Sum:
- cb9d58d7e9f04bd0fd21943a4c097e45 489 main/binary-armhf/Packages
- ae60e020b7a36b6b0060dd52eeed9787 376 main/binary-armhf/Packages.gz
+ b07c55c7233fd10f742cafe9f9df6920 485 main/binary-armhf/Packages
+ 282181ccef12640eab2dce22534ae9cb 375 main/binary-armhf/Packages.gz
  9e5edd9bfef5f32ae8d64b252586926a 100 main/binary-armhf/Release
+ b07c55c7233fd10f742cafe9f9df6920 485 main/binary-arm64/Packages
+ 282181ccef12640eab2dce22534ae9cb 375 main/binary-arm64/Packages.gz
+ 73f4f5dca9ec0eb0c8c45b2f6f5098a8 100 main/binary-arm64/Release
 SHA1:
- 02aba1fbf7a2a6ddec6b60c148226b827b76c449 489 main/binary-armhf/Packages
- e0cda3210d06b9af40ef5e27516c3cad2bed04fe 376 main/binary-armhf/Packages.gz
+ 8edf9729dae75448ccbc086891b32ee6da5f4f64 485 main/binary-armhf/Packages
+ 3aed6d68c56d38e2e4296e707c50ae7cb955c430 375 main/binary-armhf/Packages.gz
  ecce01f7a4b9b3a04942d8beb1dd4752f43861b7 100 main/binary-armhf/Release
+ 8edf9729dae75448ccbc086891b32ee6da5f4f64 485 main/binary-arm64/Packages
+ 3aed6d68c56d38e2e4296e707c50ae7cb955c430 375 main/binary-arm64/Packages.gz
+ e725318567a13ee7d3b4e8652f9ab833ee7a7026 100 main/binary-arm64/Release
 SHA256:
- 8bbcce0497f7e6e81a56e1e9be33366202d287c4a7b9451720140f273ad58850 489 main/binary-armhf/Packages
- 38786ad7ae8c942dfe31951dddf01232437b749d9272da04e2f76b6a67e3c172 376 main/binary-armhf/Packages.gz
+ 36e9519c2423f3675010845fc6935c7ab269b3258fd72db0e7f1766d1201ddd9 485 main/binary-armhf/Packages
+ 4ec27f1ec5fd40d7f3ad1a398738c37804a5ad099343a26f4c026c73f68ccecf 375 main/binary-armhf/Packages.gz
  b5472a4a5ae3355efe682e07da0c1a544345378b15331b19321b3cb4ac0232df 100 main/binary-armhf/Release
+ 36e9519c2423f3675010845fc6935c7ab269b3258fd72db0e7f1766d1201ddd9 485 main/binary-arm64/Packages
+ 4ec27f1ec5fd40d7f3ad1a398738c37804a5ad099343a26f4c026c73f68ccecf 375 main/binary-arm64/Packages.gz
+ d650db4fc4975211802a893e9c6847c067b5eb7bd613b76e145619a9dc1cf327 100 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1E3djMvrh1U+/BQX5bN9XdQaXAQFAmp9jugACgkQ5bN9XdQa
-XASjJxAAqVWuRg9+otL0NmGrBSXZLZQwt+2LPy7mFzzRLy011qMK9elYjviu0+9J
-56mahRR3bDt4jL/G3vz8Myk+Ali9bn99TPJqrJE5IUwaEHsLGQW1rfZYVAkgy4D6
-yDpTLCk6BSSu8kH/m9sKKQNevPL/4D1+cMu9YdSvLySUMbkN4Dyzul08/ERa5ivy
-AE+g25ZNAzXCgGe2VQmTZm3IWGQlDfO+Q+/zd/Lg7IxFRwvgt4b+mBsCvCtGVbdX
-s3gwUvBPNL7+4QSzfu7oHi8XI7rUBKtTQVz9WqnVHVOKiKqlnz7CLe3soWlG7Lwd
-pr+93Wv8stphWGffDnCg3NyABkOYbfV5FMb8OmN/bRnun64Q/ceeJIIklgPMF/P0
-AAgvHp0AJ5UdRreL5u+OSohP6ZbwKDAXhkwiNDyIXme29TuaBZH8kizwMrYpg7p4
-F6AYXe6r4ngasUyZytkQfl7XGS9XYnhNNf3rLuWCVBSRftKWvMRkZk9JGhhXFVot
-+u64r/5M7jojg3tYxXgrGXVUZw4Uz/MH/uG4lXPX/PfFHhTFOCDcfstF4xGukMeS
-1vVIO4/LaqmFgnhom0a4gXXvZabG48aqWmk98tNdoxlhN3RFyoNqes4WiiA+9khT
-d9GaFzDa4VkjPh+PjLVnxt8wnJpkO7MvB/MGlfcZGlCWLZHWnZE=
-=txUm
+iQIzBAEBCgAdFiEE1E3djMvrh1U+/BQX5bN9XdQaXAQFAmp9l6AACgkQ5bN9XdQa
+XARPvA/+NP1r/iNKTEg+iePOmKW71OJn1DZ96SXGuom6DjtCjxLm6bHdTKiJyxGe
+nlIgY6icF0r7hUHCFzF0mHXLQP/J54I1k4k0swq2d8mZdNPJ3VwHokAhVUGbXMBY
+PzD6eKqBzwfM1bjPyGWoHNqsbJo/kotllIYefuseqaf7h2+WGyl+2agAeMozagnc
+4rri9KtyxtE7OW9VcpH3vBvfnY0ggwEYoU3jBH6H8KMkAVc7H+wYu3j+mSU1PTPj
+2xxVs03M19cybof9wtctaEERayirFDLM8UgJKsL2m/p9XAGTRBNPhwi1Ups8PARE
+KHLC5Kt1YX/M9aFaqXpgdzMlC56l4lHnjT+y+saEEwQtsIk1vfwWULwD9BmZO4yG
+QhGYps0ASfyHMJOYCEjTi1hELNjoCdhupi3cP9un2Xr6u29VwilZn50L88HCgLbm
+mOeMOCzrpIipQjFgzlNj58w8rpVBq2Rz8Grl1IaPv6B+ZDlJbl1t91Ru/aIc9GYu
+j1jLbsGr0rfjZ1HvTmsQ1cF31LnTyigLoN5ZaA6JySoy5iI6yAt6QQPUPI8Hnfyc
+dGBSGMYdGx8/9C1+9+faKzldSmT/M43qi9Jq3IUdHIjEBhVgPLi+9WM97xL7aC2t
+JvcuTnsu/f/JS987kVHMk+Po1z1gTovdTw3YdTTUN3p5IKw9qmw=
+=rTH7
 -----END PGP SIGNATURE-----
