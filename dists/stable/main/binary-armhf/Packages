@@ -6,9 +6,9 @@ Maintainer: You <anssi.rauhala@fi.rohmeurope.com>
 Priority: optional
 Section: web
 Filename: pool/main/a/adcapp/adcapp_1.0.0_all.deb
-Size: 252036
-SHA256: ff400edbb54c0fe2a8f136f5a9c8dbe0b2fbe0594905e4d6cc98761209bc14b0
-SHA1: 564ad64c2d845d2886972cb45fdd3ef6d77b85fd
-MD5sum: 9fb1b3bb35908475bba3081fa64b7506
+Size: 252000
+SHA256: f135d483ad4caa107b30ecd4d1c33a5db57a55581258d1d05b34c98737336c17
+SHA1: 9be2db1a0381cd05a893d6790ad2a83e6fbce8f9
+MD5sum: ef44e6fa90c366e539077a0ce7e99d89
 Description: ADC App web UI and server. Serves the web UI and API over mDNS on the local network.
 
