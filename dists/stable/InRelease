@@ -4,44 +4,44 @@ Hash: SHA512
 Origin: adcapp
 Label: adcapp
 Codename: stable
-Date: Thu, 13 Aug 2026 10:13:41 UTC
+Date: Thu, 13 Aug 2026 12:39:03 UTC
 Architectures: armhf arm64
 Components: main
 Description: adcapp apt repository
 MD5Sum:
- e7cfb58dc94ca94911c9cdef0037cdfa 485 main/binary-armhf/Packages
- efde0ce2c9361587ff211fd95b7f49e9 373 main/binary-armhf/Packages.gz
+ e99779a1e0d3dccd7aa8908ff4528ca9 502 main/binary-armhf/Packages
+ 33accb7bd7a417ac23589c2b4637a050 383 main/binary-armhf/Packages.gz
  9e5edd9bfef5f32ae8d64b252586926a 100 main/binary-armhf/Release
- e7cfb58dc94ca94911c9cdef0037cdfa 485 main/binary-arm64/Packages
- efde0ce2c9361587ff211fd95b7f49e9 373 main/binary-arm64/Packages.gz
+ e99779a1e0d3dccd7aa8908ff4528ca9 502 main/binary-arm64/Packages
+ 33accb7bd7a417ac23589c2b4637a050 383 main/binary-arm64/Packages.gz
  73f4f5dca9ec0eb0c8c45b2f6f5098a8 100 main/binary-arm64/Release
 SHA1:
- 14cdd5cf4dde4c90d0c31b395a4686b76d2ab9ac 485 main/binary-armhf/Packages
- d729eaf2d1fa62ff7698525d01d94cdc2bf2c24d 373 main/binary-armhf/Packages.gz
+ 2b88dbfe522a200dba6b6980b6dd83bdc93369c0 502 main/binary-armhf/Packages
+ 4afdaf34f483bba79254c0b7a64548e07c0c2bd9 383 main/binary-armhf/Packages.gz
  ecce01f7a4b9b3a04942d8beb1dd4752f43861b7 100 main/binary-armhf/Release
- 14cdd5cf4dde4c90d0c31b395a4686b76d2ab9ac 485 main/binary-arm64/Packages
- d729eaf2d1fa62ff7698525d01d94cdc2bf2c24d 373 main/binary-arm64/Packages.gz
+ 2b88dbfe522a200dba6b6980b6dd83bdc93369c0 502 main/binary-arm64/Packages
+ 4afdaf34f483bba79254c0b7a64548e07c0c2bd9 383 main/binary-arm64/Packages.gz
  e725318567a13ee7d3b4e8652f9ab833ee7a7026 100 main/binary-arm64/Release
 SHA256:
- ab3883bad3af4fb283f40bf225491bf8bdb427610a5a7411e85c932aa4c3df62 485 main/binary-armhf/Packages
- 3c10877b6fee23b4779c67ae2500e41a52a34d1022ff09921b2b732adde74bd2 373 main/binary-armhf/Packages.gz
+ 17ac93edaadb3b15483017866e215345d15f0902f558b6fb2a43450e77243b71 502 main/binary-armhf/Packages
+ e94ca72fb8ab82f4f55846d1a73ff80721f05e7886eba7508c999ec7cdc2a038 383 main/binary-armhf/Packages.gz
  b5472a4a5ae3355efe682e07da0c1a544345378b15331b19321b3cb4ac0232df 100 main/binary-armhf/Release
- ab3883bad3af4fb283f40bf225491bf8bdb427610a5a7411e85c932aa4c3df62 485 main/binary-arm64/Packages
- 3c10877b6fee23b4779c67ae2500e41a52a34d1022ff09921b2b732adde74bd2 373 main/binary-arm64/Packages.gz
+ 17ac93edaadb3b15483017866e215345d15f0902f558b6fb2a43450e77243b71 502 main/binary-arm64/Packages
+ e94ca72fb8ab82f4f55846d1a73ff80721f05e7886eba7508c999ec7cdc2a038 383 main/binary-arm64/Packages.gz
  d650db4fc4975211802a893e9c6847c067b5eb7bd613b76e145619a9dc1cf327 100 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1E3djMvrh1U+/BQX5bN9XdQaXAQFAmp9mNUACgkQ5bN9XdQa
-XATGohAAq1jPPBhKMIkeZqqP22x4UMHfxy7pnNQW0H+IaqZBng7frKQpyoC1GUcV
-jxzUCgtr8zwy9JpsckJgTqg4ClcKi5Ez1y63dF+sZ4+XFr3aWkpjPMOyetohlHrQ
-ZqJL0wTdv038nMbDY0zr9vnDJfZSg6ayTNWfOzCF8meh+S3c+odyeXPSqLTqUIPL
-qqqQRTCRkJUfgLTyWFJuoXW8q4fnTUMeUTa9u450Hl1PY9i8lRHAD/lEdLOPpasB
-fLkp/MUEwJo0Br757pMlUv3s0zZk1toGFBmj734ssiU9Q6mFZ3+EGy+Kh80kbrvK
-qd3OLhKdJcqbc4RALe03M6SMpajhxETW0coalbip8vcoBQbuXMUkbpxSXjGR91WV
-/8qAcI6yyq+NxkjVXkwYznZnrYLXCWsN0fFPKDCR3XAK0usCKM3FbG7K6StIBiur
-7/QBtV4ACIXBmjLzYox3F1pQpZKOEUDnVqdIG+DuVVWoHb/ZlyEFz/yKdrtDvGVb
-J6nTQEx7L3cGqvZHdnF2SOZv9HYqeIoDizyn7Hx+Ir2dnu14IgySbUgkf2dEM2kb
-hPEh6+6xudc1/L0tslRUqSXMwYlCCbkptTyqEjRuanqYMR+mipIMXWaX5j7fdnJK
-T20+Kln6OhEHux0dEAovV+08Td3LmieHVRw/kJMvgB517XzjUoc=
-=iWvO
+iQIzBAEBCgAdFiEE1E3djMvrh1U+/BQX5bN9XdQaXAQFAmp9uugACgkQ5bN9XdQa
+XAR6WA//XcG6yH+CExG9H3sQyJm1z3zmX3T4dOYWiCbJtI/Nuq6P+GQuqmfb4BOv
+28d6r4RSnnJ448Z7dG2gMTHjs5xdKu/V4uI3KLx/z1GlV5g972jb92CUuG7khnEv
+kn5yKPE0aNfx0/JMvwAl1iQyx7rVVIfy6elWZT71eZQcRDy7qrnQG4VxblaqyymE
+keVw6+rpIipPUpRGtPOfjXEFy2lKpnAjctCi6Bt22PAFuq0mzf2Pl4uzk0NIhYN6
+B6Ffq/au+m3E/MZNzscfZTkSbG7JM22FdKKe8dfTIGlwirk1reOko1qRulcv7DDv
+XCE89VY6XVtS0cq6nOjHFUy2h09diwBzIjGQsoy732Kihy+dSO4F4VRWIZCnUcsz
+pdTSgQu87JlEw6P3qWJ5dElexeSHaXuV4wD0Sdjwkb/5tKMuIAgwpNv2xEeY2xZa
+2vnMwjForIZh7Rl7RGjSqPFPlTpK+++warxA1a+zO8uPJym6HoR3eLA8WcXqn5T7
+alXHZcbWSPDGrfrFjvDXCqEPG1J+jbztbI5oCuIRQ+3DQ53d9cHERTcDuWOQ3n5M
+i1ksRXJT6CdFWCprnpk7ldMM2Wbbm+RcJV13MpOimNwXvp626VIeC9QgtS9HXttE
+5XumT5KbWTiqeCl358CyU9VkK2xl1St5vSmv4NpeYq4j3pDPC28=
+=jld0
 -----END PGP SIGNATURE-----
