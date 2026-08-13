@@ -1,28 +1,28 @@
 Origin: adcapp
 Label: adcapp
 Codename: stable
-Date: Thu, 13 Aug 2026 12:48:17 UTC
+Date: Thu, 13 Aug 2026 12:54:27 UTC
 Architectures: armhf arm64
 Components: main
 Description: adcapp apt repository
 MD5Sum:
- 7b439e0c0ef4a82b1521e4b9993072d3 502 main/binary-armhf/Packages
- f7c9b25c8b2c7702c7ab389bd95d27c1 384 main/binary-armhf/Packages.gz
+ f017df1c5113374e11c71f828eb9a722 502 main/binary-armhf/Packages
+ 8b1c782cba12b687a17cb65dd13be20f 382 main/binary-armhf/Packages.gz
  9e5edd9bfef5f32ae8d64b252586926a 100 main/binary-armhf/Release
- 7b439e0c0ef4a82b1521e4b9993072d3 502 main/binary-arm64/Packages
- f7c9b25c8b2c7702c7ab389bd95d27c1 384 main/binary-arm64/Packages.gz
+ f017df1c5113374e11c71f828eb9a722 502 main/binary-arm64/Packages
+ 8b1c782cba12b687a17cb65dd13be20f 382 main/binary-arm64/Packages.gz
  73f4f5dca9ec0eb0c8c45b2f6f5098a8 100 main/binary-arm64/Release
 SHA1:
- c36dd01daa00ccb08359bda14373de02354d25f3 502 main/binary-armhf/Packages
- 17680ba6c628616e7418c9888b35ea717d374fc4 384 main/binary-armhf/Packages.gz
+ 485622f9ddffa7fabaad9354159976425638e52b 502 main/binary-armhf/Packages
+ 9dbdd9200b9d174e00ed22c7d2e8c66d759f5f74 382 main/binary-armhf/Packages.gz
  ecce01f7a4b9b3a04942d8beb1dd4752f43861b7 100 main/binary-armhf/Release
- c36dd01daa00ccb08359bda14373de02354d25f3 502 main/binary-arm64/Packages
- 17680ba6c628616e7418c9888b35ea717d374fc4 384 main/binary-arm64/Packages.gz
+ 485622f9ddffa7fabaad9354159976425638e52b 502 main/binary-arm64/Packages
+ 9dbdd9200b9d174e00ed22c7d2e8c66d759f5f74 382 main/binary-arm64/Packages.gz
  e725318567a13ee7d3b4e8652f9ab833ee7a7026 100 main/binary-arm64/Release
 SHA256:
- f19d138a249ccc27c4482e860f6cd3b82fe804e1868f02dfbd21ff339a6c1934 502 main/binary-armhf/Packages
- b6ca145f64884a71771894cf022ae38d0d18edddcf2bcf1f681830648d8a08d0 384 main/binary-armhf/Packages.gz
+ af1197249c4b52c3e31fce8a808794dc1c618f3f9ea31fedd1ce03d095f38afb 502 main/binary-armhf/Packages
+ 00d227449ebb7dd6f3c54fbdd633ba9834195bd7f5da84c1092b03c4fea258ad 382 main/binary-armhf/Packages.gz
  b5472a4a5ae3355efe682e07da0c1a544345378b15331b19321b3cb4ac0232df 100 main/binary-armhf/Release
- f19d138a249ccc27c4482e860f6cd3b82fe804e1868f02dfbd21ff339a6c1934 502 main/binary-arm64/Packages
- b6ca145f64884a71771894cf022ae38d0d18edddcf2bcf1f681830648d8a08d0 384 main/binary-arm64/Packages.gz
+ af1197249c4b52c3e31fce8a808794dc1c618f3f9ea31fedd1ce03d095f38afb 502 main/binary-arm64/Packages
+ 00d227449ebb7dd6f3c54fbdd633ba9834195bd7f5da84c1092b03c4fea258ad 382 main/binary-arm64/Packages.gz
  d650db4fc4975211802a893e9c6847c067b5eb7bd613b76e145619a9dc1cf327 100 main/binary-arm64/Release
