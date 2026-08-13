@@ -1,0 +1,5 @@
+Component: main
+Origin: adcapp
+Label: adcapp
+Architecture: armhf
+Description: adcapp apt repository

@@ -1,0 +1,19 @@
+Origin: adcapp
+Label: adcapp
+Codename: stable
+Date: Thu, 13 Aug 2026 09:31:20 UTC
+Architectures: armhf
+Components: main
+Description: adcapp apt repository
+MD5Sum:
+ cb9d58d7e9f04bd0fd21943a4c097e45 489 main/binary-armhf/Packages
+ ae60e020b7a36b6b0060dd52eeed9787 376 main/binary-armhf/Packages.gz
+ 9e5edd9bfef5f32ae8d64b252586926a 100 main/binary-armhf/Release
+SHA1:
+ 02aba1fbf7a2a6ddec6b60c148226b827b76c449 489 main/binary-armhf/Packages
+ e0cda3210d06b9af40ef5e27516c3cad2bed04fe 376 main/binary-armhf/Packages.gz
+ ecce01f7a4b9b3a04942d8beb1dd4752f43861b7 100 main/binary-armhf/Release
+SHA256:
+ 8bbcce0497f7e6e81a56e1e9be33366202d287c4a7b9451720140f273ad58850 489 main/binary-armhf/Packages
+ 38786ad7ae8c942dfe31951dddf01232437b749d9272da04e2f76b6a67e3c172 376 main/binary-armhf/Packages.gz
+ b5472a4a5ae3355efe682e07da0c1a544345378b15331b19321b3cb4ac0232df 100 main/binary-armhf/Release

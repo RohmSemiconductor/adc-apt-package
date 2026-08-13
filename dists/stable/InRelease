@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: adcapp
+Label: adcapp
+Codename: stable
+Date: Thu, 13 Aug 2026 09:31:20 UTC
+Architectures: armhf
+Components: main
+Description: adcapp apt repository
+MD5Sum:
+ cb9d58d7e9f04bd0fd21943a4c097e45 489 main/binary-armhf/Packages
+ ae60e020b7a36b6b0060dd52eeed9787 376 main/binary-armhf/Packages.gz
+ 9e5edd9bfef5f32ae8d64b252586926a 100 main/binary-armhf/Release
+SHA1:
+ 02aba1fbf7a2a6ddec6b60c148226b827b76c449 489 main/binary-armhf/Packages
+ e0cda3210d06b9af40ef5e27516c3cad2bed04fe 376 main/binary-armhf/Packages.gz
+ ecce01f7a4b9b3a04942d8beb1dd4752f43861b7 100 main/binary-armhf/Release
+SHA256:
+ 8bbcce0497f7e6e81a56e1e9be33366202d287c4a7b9451720140f273ad58850 489 main/binary-armhf/Packages
+ 38786ad7ae8c942dfe31951dddf01232437b749d9272da04e2f76b6a67e3c172 376 main/binary-armhf/Packages.gz
+ b5472a4a5ae3355efe682e07da0c1a544345378b15331b19321b3cb4ac0232df 100 main/binary-armhf/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE1E3djMvrh1U+/BQX5bN9XdQaXAQFAmp9jugACgkQ5bN9XdQa
+XASjJxAAqVWuRg9+otL0NmGrBSXZLZQwt+2LPy7mFzzRLy011qMK9elYjviu0+9J
+56mahRR3bDt4jL/G3vz8Myk+Ali9bn99TPJqrJE5IUwaEHsLGQW1rfZYVAkgy4D6
+yDpTLCk6BSSu8kH/m9sKKQNevPL/4D1+cMu9YdSvLySUMbkN4Dyzul08/ERa5ivy
+AE+g25ZNAzXCgGe2VQmTZm3IWGQlDfO+Q+/zd/Lg7IxFRwvgt4b+mBsCvCtGVbdX
+s3gwUvBPNL7+4QSzfu7oHi8XI7rUBKtTQVz9WqnVHVOKiKqlnz7CLe3soWlG7Lwd
+pr+93Wv8stphWGffDnCg3NyABkOYbfV5FMb8OmN/bRnun64Q/ceeJIIklgPMF/P0
+AAgvHp0AJ5UdRreL5u+OSohP6ZbwKDAXhkwiNDyIXme29TuaBZH8kizwMrYpg7p4
+F6AYXe6r4ngasUyZytkQfl7XGS9XYnhNNf3rLuWCVBSRftKWvMRkZk9JGhhXFVot
++u64r/5M7jojg3tYxXgrGXVUZw4Uz/MH/uG4lXPX/PfFHhTFOCDcfstF4xGukMeS
+1vVIO4/LaqmFgnhom0a4gXXvZabG48aqWmk98tNdoxlhN3RFyoNqes4WiiA+9khT
+d9GaFzDa4VkjPh+PjLVnxt8wnJpkO7MvB/MGlfcZGlCWLZHWnZE=
+=txUm
+-----END PGP SIGNATURE-----
