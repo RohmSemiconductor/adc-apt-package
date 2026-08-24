@@ -1,7 +1,7 @@
 Origin: adcapp
 Label: adcapp
 Codename: stable
-Architectures: armhf arm64
+Architectures: armhf
 Components: main
 Description: adcapp apt repository
 SignWith: D44DDD8CCBEB87553EFC1417E5B37D5DD41A5C04
