@@ -1,19 +1,19 @@
 Origin: adcapp
 Label: adcapp
 Codename: stable
-Date: Mon, 24 Aug 2026 10:23:21 UTC
+Date: Wed, 26 Aug 2026 09:29:47 UTC
 Architectures: armhf
 Components: main
 Description: adcapp apt repository
 MD5Sum:
- 8d0e8f691765fa81027d53c7485d9fc3 1632 main/binary-armhf/Packages
- 769f41875c2384da76f64fb77837f8e9 777 main/binary-armhf/Packages.gz
+ 01e423bb0277a85fbd2bd85f9803a3d8 1711 main/binary-armhf/Packages
+ c34e151262d418097752e814c63e7384 813 main/binary-armhf/Packages.gz
  9e5edd9bfef5f32ae8d64b252586926a 100 main/binary-armhf/Release
 SHA1:
- 5a2c6955bb8795b8235566abac5faad8d6e1fdb5 1632 main/binary-armhf/Packages
- 7951768ba4c28de990a5159fa07bf5c3d6d49095 777 main/binary-armhf/Packages.gz
+ 860fc13cd929d7d959d7dcf05da47d0a693b287a 1711 main/binary-armhf/Packages
+ eb27c670c6fee1650c98d1e7f2cc28f953c5d5cd 813 main/binary-armhf/Packages.gz
  ecce01f7a4b9b3a04942d8beb1dd4752f43861b7 100 main/binary-armhf/Release
 SHA256:
- 0db3f7a9a8d2e631ef4c33eb18c57cbcae848f728c13e372cc50be00296cd5ef 1632 main/binary-armhf/Packages
- 2ed82295c23c5b26aed776538adbd77c51c7b8dd272d058d4cdcf3396f8fc52c 777 main/binary-armhf/Packages.gz
+ cb8afdc140afc3a7ed810a0d6438570bf0ac6e28c0b41584adbbf3c42caacda4 1711 main/binary-armhf/Packages
+ d8834a9405617a4b8257d912561e3e1dff6251aa4be602936e9bd74f2a8c2cbe 813 main/binary-armhf/Packages.gz
  b5472a4a5ae3355efe682e07da0c1a544345378b15331b19321b3cb4ac0232df 100 main/binary-armhf/Release

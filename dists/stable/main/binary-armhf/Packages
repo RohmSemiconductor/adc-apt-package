@@ -1,32 +1,33 @@
 Package: adc-app
-Version: 1.1.0
+Version: 1.1.1
 Architecture: all
-Depends: python3, python3-aiohttp, avahi-daemon, adc-streamer (>= 1.0.0)
+Depends: python3, python3-aiohttp, avahi-daemon, adc-streamer (>= 1.0.1)
 Maintainer: You <anssi.rauhala@fi.rohmeurope.com>
 Priority: optional
 Section: web
-Filename: pool/main/a/adc-app/adc-app_1.1.0_all.deb
-Size: 252064
-SHA256: 25f0fe3d650078390b85a189763c169017458c7e03cd4ac420daa610ba914fc9
-SHA1: babb9bed016177119f7e843995b49c0666f231a1
-MD5sum: aba42d5b89cc79b1f37559f694be650e
+Filename: pool/main/a/adc-app/adc-app_1.1.1_all.deb
+Size: 252072
+SHA256: 48cb0b66f27fbd1729ababb1e7a84f2ffb67581418bedddaac53590e982abeb9
+SHA1: 405234ec763fd1d480ce912859b4d40132096fe9
+MD5sum: 13d8704eca21856713100d740f5d9e21
 Description: ADC App web UI and server. Serves the web UI and API over mDNS on the local network.
 
 Package: adc-streamer
-Version: 1.0.0
+Version: 1.0.1
 Architecture: armhf
 Depends: libc6
 Maintainer: You <anssi.rauhala@fi.rohmeurope.com>
 Priority: optional
 Section: misc
-Filename: pool/main/a/adc-streamer/adc-streamer_1.0.0_armhf.deb
-Size: 10212
-SHA256: 6918e585f6c144025bcd2a2a76a0ba1ae6f41332ddbae9076bda2907a72c8181
-SHA1: c6c9092fd6d425dd1e3b93fe4087c8f1869a3d2d
-MD5sum: 4ca8e395e9ab6160572cdac59480bb8d
+Filename: pool/main/a/adc-streamer/adc-streamer_1.0.1_armhf.deb
+Size: 14460
+SHA256: 6514d5c0e1020e3444cbc775bb3795c1a71b6337aa2d34e9ad6fcfd702acf095
+SHA1: 06f37b3a0911f4dcab8d670c30aa8733bb06bd35
+MD5sum: 2918e66bbd0686146f5e749f89fc848a
 Description: ADC DMA streaming daemon for adc-app. Provides the rpi_adc_stream
  binary that adc_server.py starts and stops to stream ADC samples from the
- MCP3202 via DMA into the shared-memory ring buffer.
+ MCP3202 via DMA into the shared-memory ring buffer, and the mvaring Python
+ extension adc_server.py uses to read that ring buffer.
 
 Package: adcapp
 Version: 1.0.0
