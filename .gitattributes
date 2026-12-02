@@ -1,0 +1,2 @@
+# Preserve the exact bytes covered by APT hashes and signatures.
+dists/** -text

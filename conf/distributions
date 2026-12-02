@@ -4,4 +4,4 @@ Codename: stable
 Architectures: armhf
 Components: main
 Description: adcapp apt repository
-SignWith: D44DDD8CCBEB87553EFC1417E5B37D5DD41A5C04
+SignWith: C41C0A62E30AE220685543D041C648D6C2CEF7B3
