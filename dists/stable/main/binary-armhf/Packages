@@ -1,15 +1,15 @@
 Package: adc-app
-Version: 1.1.2
+Version: 2.0.0
 Architecture: all
 Depends: python3, python3-aiohttp, avahi-daemon, adc-streamer (>= 1.0.1)
 Maintainer: You <anssi.rauhala@fi.rohmeurope.com>
 Priority: optional
 Section: web
-Filename: pool/main/a/adc-app/adc-app_1.1.2_all.deb
-Size: 252076
-SHA256: 9dfa65c4fa9793af0430b3f82cad44d298f4396fa244cbf53bb154ed14f8ec61
-SHA1: f87058c009dde9a58676f10ea9a2f32f7715570b
-MD5sum: d0ce1bf2a2d157bc7f649f7d813152ee
+Filename: pool/main/a/adc-app/adc-app_2.0.0_all.deb
+Size: 291516
+SHA256: ba799768a7ab45947b25ee1556f21070cd5ea4feebca110b010fec18f8822d56
+SHA1: 962ea2005973f9dced1722d67cfbe5efb4ab39bb
+MD5sum: 6b5586dc5ca94fce87610b0f7299ffe1
 Description: ADC App web UI and server. Serves the web UI and API over mDNS on the local network.
 
 Package: adc-streamer
