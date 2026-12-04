@@ -3,8 +3,8 @@ set -eu
 
 REPO_URL="https://raw.githubusercontent.com/RohmSemiconductor/adc-apt-package/main"
 KEY_URL="$REPO_URL/pubkey.gpg"
-KEYRING_PATH="/usr/share/keyrings/adc-app.gpg"
-SOURCE_LIST_PATH="/etc/apt/sources.list.d/adc-app.list"
+KEYRING_PATH="/usr/share/keyrings/rohm-adc-app.gpg"
+SOURCE_LIST_PATH="/etc/apt/sources.list.d/rohm-adc-app.list"
 EXPECTED_FINGERPRINT="C41C0A62E30AE220685543D041C648D6C2CEF7B3"
 
 fail() {
@@ -61,20 +61,20 @@ if [ "$fingerprint" != "$EXPECTED_FINGERPRINT" ]; then
 fi
 
 if ! gpg --batch --yes --dearmor \
-    --output "$tmp_dir/adc-app.gpg" "$tmp_dir/pubkey.asc"; then
+    --output "$tmp_dir/rohm-adc-app.gpg" "$tmp_dir/pubkey.asc"; then
     fail "Could not convert the repository key to a keyring."
 fi
 
 printf 'deb [arch=armhf signed-by=%s] %s stable main\n' \
-    "$KEYRING_PATH" "$REPO_URL" > "$tmp_dir/adc-app.list"
+    "$KEYRING_PATH" "$REPO_URL" > "$tmp_dir/rohm-adc-app.list"
 
 install -d -m 0755 /usr/share/keyrings /etc/apt/sources.list.d
-install -m 0644 "$tmp_dir/adc-app.gpg" "$KEYRING_PATH"
-install -m 0644 "$tmp_dir/adc-app.list" "$SOURCE_LIST_PATH"
+install -m 0644 "$tmp_dir/rohm-adc-app.gpg" "$KEYRING_PATH"
+install -m 0644 "$tmp_dir/rohm-adc-app.list" "$SOURCE_LIST_PATH"
 
 if ! apt-get update; then
     fail "apt-get update failed after configuring the ADC package repository."
 fi
 
 printf '\nADC package repository configured.\n'
-printf 'Install the application with: sudo apt install adc-app\n'
+printf 'Install the application with: sudo apt install rohm-adc-app\n'

@@ -1,0 +1,31 @@
+Package: rohm-adc-app
+Version: 2.0.1
+Architecture: all
+Depends: python3, python3-aiohttp, avahi-daemon, rohm-adc-streamer (>= 1.0.2)
+Maintainer: You <anssi.rauhala@fi.rohmeurope.com>
+Priority: optional
+Section: web
+Filename: pool/main/r/rohm-adc-app/rohm-adc-app_2.0.1_all.deb
+Size: 291704
+SHA256: 69c12d45283feded0fc5d3d37a1283c8ea15cb8a1957e7cbcd6b853b37de1d66
+SHA1: 22ec0ef99592197cba9a9af11b753c804d1e6097
+MD5sum: 5e7868f969d8e2a7acae1a995b4de686
+Description: ADC App web UI and server. Serves the web UI and API over mDNS on the local network.
+
+Package: rohm-adc-streamer
+Version: 1.0.2
+Architecture: armhf
+Depends: libc6 (>= 2.41), python3 (>= 3.13), python3 (<< 3.14)
+Maintainer: You <anssi.rauhala@fi.rohmeurope.com>
+Priority: optional
+Section: misc
+Filename: pool/main/r/rohm-adc-streamer/rohm-adc-streamer_1.0.2_armhf.deb
+Size: 14844
+SHA256: 201f636ef7bde937e857fca8ab6b1d5b848fa091fffcdf394ef7f64c8161fbfd
+SHA1: 1dc3c99d42db7bb8770dbae459dee08d3f390a64
+MD5sum: ce327aef675d0dfc48460651f0b8cad5
+Description: ADC DMA streaming daemon for rohm-adc-app. Provides the rpi_adc_stream
+ binary that adc_server.py starts and stops to stream ADC samples from the
+ MCP3202 via DMA into the shared-memory ring buffer, and the mvaring Python
+ extension adc_server.py uses to read that ring buffer.
+
