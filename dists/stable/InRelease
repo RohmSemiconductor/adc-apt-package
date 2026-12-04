@@ -4,26 +4,26 @@ Hash: SHA512
 Origin: adcapp
 Label: adcapp
 Codename: stable
-Date: Thu, 03 Dec 2026 13:13:37 UTC
+Date: Fri, 04 Dec 2026 08:50:17 UTC
 Architectures: armhf
 Components: main
 Description: adcapp apt repository
 MD5Sum:
- 9147a6612ff073ac500e4d86607775d6 1209 main/binary-armhf/Packages
- 92c3602882f8aa21d8a72d8d9534bb38 687 main/binary-armhf/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-armhf/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-armhf/Packages.gz
  9e5edd9bfef5f32ae8d64b252586926a 100 main/binary-armhf/Release
 SHA1:
- 154ef7b09cdec303e13f638b023ee1153c284ba6 1209 main/binary-armhf/Packages
- edb2cf0a33225c4cadc92ac30198d90e8c57656e 687 main/binary-armhf/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-armhf/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-armhf/Packages.gz
  ecce01f7a4b9b3a04942d8beb1dd4752f43861b7 100 main/binary-armhf/Release
 SHA256:
- baf40242bb013061b97546fcf7f748a499d30ffbb29d98195a95a01c6cb316af 1209 main/binary-armhf/Packages
- cc555d7e57a359644a39b1f2770aa3af0c3fe8f1d7abd9f5cf75f3ca4c22399a 687 main/binary-armhf/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-armhf/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-armhf/Packages.gz
  b5472a4a5ae3355efe682e07da0c1a544345378b15331b19321b3cb4ac0232df 100 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTEHApi4wriIGhVQ9BBxkjWws73swUCaxFrAgAKCRBBxkjWws73
-s3BeAP9CbvsjynB6ppeS85oAIEbkSmLMDjys5r7fy95ZdxdG/wD8DTO6DV5jPx92
-tCa136vRfleREbCF9x6McnSyBzFNeg8=
-=8Xok
+iHUEARYKAB0WIQTEHApi4wriIGhVQ9BBxkjWws73swUCaxJ+ygAKCRBBxkjWws73
+s2wFAP4l2gzQVWpsseYp08oHk6eWKfOuOh2CEFUNnKwUaVHEZgEA6kN3330FLt90
+3bgADlNPqPgFFaxJ4loywFPAo3fVxAw=
+=Yk4N
 -----END PGP SIGNATURE-----
